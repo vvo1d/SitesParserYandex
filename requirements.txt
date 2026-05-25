@@ -1,0 +1,13 @@
+playwright==1.47.0
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+pandas==2.2.3
+openpyxl==3.1.5
+aiofiles==24.1.0
+tenacity==9.0.0
+rich==13.9.4
+fake-useragent==1.5.1
+loguru==0.7.2
+click==8.1.7
+aiohttp==3.10.10
